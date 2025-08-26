@@ -1,0 +1,15 @@
+# Chess Analyzer Requirements
+# This project uses only Python standard library
+# The only external dependency is the Stockfish chess engine binary
+
+# No Python packages required - uses subprocess to communicate with Stockfish
+# 
+# To install Stockfish on Ubuntu/Debian:
+# sudo apt install stockfish
+#
+# To install Stockfish on macOS:
+# brew install stockfish
+#
+# To install Stockfish on Windows:
+# Download from https://stockfishchess.org/download/
+
